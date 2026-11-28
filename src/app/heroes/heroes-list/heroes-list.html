@@ -1,0 +1,110 @@
+<header class="bg-dark text-center text-white py-4 border-bottom border-warning border-5">
+
+    <h1 class="display-4 fw-bold text-warning">
+        DRAGON BALL
+    </h1>
+
+    <p class="mb-0">
+        El universo de los guerreros Z
+    </p>
+
+</header>
+
+<div class="container py-4">
+
+    <div class="text-center mb-4">
+
+        <h2 class="fw-bold">
+            Explora los personajes
+        </h2>
+
+        <p class="text-secondary">
+            Conoce a los guerreros del universo Dragon Ball.
+        </p>
+
+    </div>
+
+    <div class="col-md-6 mx-auto mb-4">
+
+        <input
+            type="text"
+            class="form-control rounded-pill border-warning p-3"
+            placeholder="Buscar personaje por nombre..."
+            [(ngModel)]="filtro">
+
+    </div>
+
+    <p class="fw-bold text-secondary">
+        Personajes disponibles: {{ heroes.length }}
+    </p>
+
+    <div class="row">
+
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-3 mb-4"
+            *ngFor="let hero of heroes | heroesFilter:filtro">
+
+            <div class="card h-100 shadow-sm rounded-4 overflow-hidden">
+
+                <div class="bg-warning bg-opacity-25 p-3">
+
+                    <img
+                        [src]="hero.image"
+                        [alt]="hero.name"
+                        class="w-100 object-fit-contain"
+                        style="height: 280px;">
+
+                </div>
+
+                <div class="card-body border-top border-warning border-4">
+
+                    <h3 class="fw-bold text-dark">
+                        {{ hero.name }}
+                    </h3>
+
+                    <span class="badge rounded-pill bg-warning text-dark">
+                        {{ hero.race }}
+                    </span>
+
+                    <hr>
+
+                    <p class="mb-2">
+                        <strong>Género:</strong>
+                        {{ hero.gender }}
+                    </p>
+
+                    <p class="mb-2">
+                        <strong>KI:</strong>
+                        {{ hero.ki }}
+                    </p>
+
+                    <p class="mb-2 text-break">
+                        <strong>KI máximo:</strong>
+                        {{ hero.maxKi }}
+                    </p>
+
+                    <p class="mb-2">
+                        <strong>Afiliación:</strong>
+                        {{ hero.affiliation }}
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer class="bg-dark text-white text-center py-4 border-top border-warning border-5">
+
+    <p class="fw-bold mb-1">
+        DragonBall | Progressive Web App
+    </p>
+
+    <small>
+        Información obtenida de Dragon Ball API
+    </small>
+
+</footer>
