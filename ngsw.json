@@ -1,0 +1,94 @@
+{
+  "configVersion": 1,
+  "timestamp": 1796244200258,
+  "index": "/DragonBall/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/DragonBall/favicon.ico",
+        "/DragonBall/index.html",
+        "/DragonBall/main-6XCMSNM4.js",
+        "/DragonBall/manifest.webmanifest",
+        "/DragonBall/styles-3JVXELZN.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/DragonBall/icons/icon-128x128.png",
+        "/DragonBall/icons/icon-144x144.png",
+        "/DragonBall/icons/icon-152x152.png",
+        "/DragonBall/icons/icon-192x192.png",
+        "/DragonBall/icons/icon-384x384.png",
+        "/DragonBall/icons/icon-512x512.png",
+        "/DragonBall/icons/icon-72x72.png",
+        "/DragonBall/icons/icon-96x96.png"
+      ],
+      "patterns": [
+        "https:\\/\\/dragonball-api\\.com\\/characters\\/.*"
+      ]
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "dragonball-api",
+      "patterns": [
+        "https:\\/\\/dragonball-api\\.com\\/api\\/.*"
+      ],
+      "strategy": "freshness",
+      "maxSize": 100,
+      "maxAge": 604800000,
+      "timeoutMs": 5000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/DragonBall/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/DragonBall/icons/icon-128x128.png": "1533b48d133c70a0d4f837c2d3b2fe16c5c02404",
+    "/DragonBall/icons/icon-144x144.png": "4f5a0c8e84216cfb1a80393b8377b6f6e119d1e1",
+    "/DragonBall/icons/icon-152x152.png": "337796301c5f940e73d9ba4cb1360874de856b1b",
+    "/DragonBall/icons/icon-192x192.png": "2a1903abc132a97ca0d3b04f71a3b66e240367c1",
+    "/DragonBall/icons/icon-384x384.png": "478771ff61688179a2abea5fd5848d322656b915",
+    "/DragonBall/icons/icon-512x512.png": "fc33d5e9390d23b7819257e03a1f24cb43005007",
+    "/DragonBall/icons/icon-72x72.png": "85854209e13b26fc3c68ced56c8b518fe784323f",
+    "/DragonBall/icons/icon-96x96.png": "90fb14071224029102f4680967aa78eefef97a71",
+    "/DragonBall/index.html": "94a5fcec744e1818f22ed077d2ded7512361ce83",
+    "/DragonBall/main-6XCMSNM4.js": "7f680081ae099c1d17a7ced418751f2c01dd2b16",
+    "/DragonBall/manifest.webmanifest": "8cac4e3d5a3fad4d5cffe5837a7050e3eec02b79",
+    "/DragonBall/styles-3JVXELZN.css": "90adfa9a919008849c16e97273b0e8aecd173272"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
